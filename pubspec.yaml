@@ -11,6 +11,8 @@ dependencies:
     sdk: flutter
   path_provider: ^2.1.5
 
+  kosmos_core:
+    path: ../kosmos_core
 dev_dependencies:
   flutter_test:
     sdk: flutter

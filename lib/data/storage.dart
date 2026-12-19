@@ -7,6 +7,12 @@ abstract class KosmosStorage {
   Future<void> save(Map<String, dynamic> data);
 }
 
+/// Optional capability for storage that can preserve its original data before
+/// a format migration. Memory storage does not need a disk backup.
+abstract class BackupCapableKosmosStorage {
+  Future<void> backupOriginal();
+}
+
 class MemoryStorage implements KosmosStorage {
   Map<String, dynamic>? data;
 
